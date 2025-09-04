@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <PackageId>nvan.XPlaneConnector</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Martín Durán</Authors>
+    <Company>NVAN</Company>
+    <Description>C# connector library for X-Plane with new API REST and WebSockets</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/nvan/xplane-connector</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>
