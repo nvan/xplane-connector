@@ -114,6 +114,17 @@ the `FindDatarefAsync()` method, it's gonna look up in the cache before creating
 
 This way we ensure each dataref object is up to date and there are no duplicate actions.
 
+### Arrays and Strings
+This library supports both array and string Datarefs.
+
+String ones will just return a string as the Value, and will accept a String too.
+
+To interact with an array, just call it like with the old libraries, by using [x] to indicate the index:
+```C#
+xPlaneConnector.SubscribeToDatarefAsync("Airbus/EnginePower[0]");
+xPlaneConnector.SubscribeToDatarefAsync("Airbus/EnginePower[1]");
+```
+
 ### Commands
 You can activate a command once, or begin/end a push & hold command.
 
