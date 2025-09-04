@@ -143,6 +143,13 @@ namespace nvan.XPlaneConnector
         {
             await dataref.UnsubscribeAsync();
             _subscribedDatarefs.Remove(dataref);
+
+            if (dataref.Index == null)
+            {
+                _subscribedIndices.Remove(dataref.Id);
+                return;
+            }
+            ((SortedList<byte, Dataref>)_subscribedIndices[dataref.Id]).Remove((byte)dataref.Index);
         }
 
         public async Task UnsuscribeFromAllDatarefs()
